@@ -1,0 +1,2 @@
+Place this directory contents in your Netlify site.
+This 'public' folder contains static assets that are served from the root of your domain.
